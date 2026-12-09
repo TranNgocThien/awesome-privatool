@@ -34,6 +34,7 @@ There are currently **140 tools** across 9 categories.
 - [Aspect Ratio Calculator](https://privatool.com/tools/aspect-ratio-calculator): Calculate aspect ratios, resize dimensions proportionally, and convert between common ratios.
 - [Meme Generator](https://privatool.com/tools/meme-generator): Create memes online free. Add Impact text to templates or your own images.
 - [Image Upscaler](https://privatool.com/tools/image-upscaler): Enlarge images 2x or 4x with AI. No quality loss. Runs in browser, no upload.
+- [CutReady SVG to DXF](https://cutready.site/svg-to-dxf): Convert vector artwork into R12 DXF files with circular arcs and millimeter sizing, in the browser without an account.
 - [SVG to PNG Converter](https://privatool.com/tools/svg-to-png): Convert SVG to PNG, JPG, or WebP with custom dimensions and scale. No upload.
 - [Background Remover](https://privatool.com/tools/background-remover): Remove image backgrounds with AI. Runs in browser — no upload. Download transparent PNG.
 - [Pixel Art Maker](https://privatool.com/tools/pixel-art-maker): Create pixel art with fill tool, mirror mode, and animation frames. Download PNG or GIF.
