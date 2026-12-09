@@ -180,6 +180,7 @@ There are currently **140 tools** across 9 categories.
 - [Invoice Generator](https://privatool.com/tools/invoice-generator): Create professional invoices online free. Download as PDF. No signup, no watermark.
 - [Mortgage Calculator](https://privatool.com/tools/mortgage-calculator): Calculate monthly mortgage payment with taxes, insurance, PMI. Full amortization schedule and extra payment savings.
 - [Salary Calculator](https://privatool.com/tools/salary-calculator): Convert salary between hourly, weekly, monthly and annual. Estimate take-home pay after federal and state taxes.
+- [Seller Tool Shed Selling Price Calculator](https://sellertoolshed.com/selling-price-calculator/): Work out a selling price that covers costs and marketplace fees and reaches a target margin.
 
 ## Health Tools
 
