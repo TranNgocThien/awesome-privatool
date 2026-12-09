@@ -23,6 +23,7 @@ There are currently **140 tools** across 9 categories.
 ## Image Tools
 
 - [Image Compressor](https://privatool.com/tools/image-compressor): Compress JPG, PNG, WebP images online free. Reduce file size up to 80% without losing quality.
+- [Photo Tool Shed](https://phototoolshed.com/): Free client-side tools for resizing, cropping, compressing and converting images.
 - [Image Resizer](https://privatool.com/tools/image-resizer): Resize images to custom dimensions or social media presets online free.
 - [Image Converter](https://privatool.com/tools/image-converter): Convert images between JPG, PNG, WebP and BMP formats online free.
 - [EPS to JPG / PNG](https://privatool.com/tools/eps-to-jpg): Convert EPS vector files to JPG or PNG images online free. Adjust resolution and quality. No upload — converted in your browser.
