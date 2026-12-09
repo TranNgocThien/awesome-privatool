@@ -133,6 +133,7 @@ There are currently **140 tools** across 9 categories.
 - [Markdown to HTML](https://privatool.com/tools/markdown-to-html): Convert Markdown to HTML with live preview online free.
 - [HTML to Markdown](https://privatool.com/tools/html-to-markdown): Convert HTML to Markdown instantly with customizable output options.
 - [Text Diff Checker](https://privatool.com/tools/text-diff): Compare two texts and highlight differences with inline and side-by-side diff views.
+- [Text Tool Shed](https://texttoolshed.com/): Count words, compare drafts and clean up pasted text in the browser without uploading it.
 - [Remove Duplicate Lines](https://privatool.com/tools/remove-duplicate-lines): Remove duplicate lines from text instantly with case-sensitive options and sorting.
 - [Text to Slug Generator](https://privatool.com/tools/text-to-slug): Convert text or titles to URL-friendly slugs with customizable separator and case options.
 - [Numbers to Words](https://privatool.com/tools/numbers-to-words): Convert numbers to words in English and Vietnamese. Cardinal, ordinal and currency formats.
