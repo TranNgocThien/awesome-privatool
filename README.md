@@ -124,6 +124,7 @@ There are currently **140 tools** across 9 categories.
 - [Barcode Generator](https://privatool.com/tools/barcode-generator): Generate barcodes in Code 128, EAN-13, UPC-A, Code 39 and more. Download SVG or PNG.
 - [JSON to XML Converter](https://privatool.com/tools/json-to-xml): Convert between JSON and XML formats. Handles nested objects, arrays, and attributes.
 - [IP Address Lookup](https://privatool.com/tools/ip-lookup): Look up any IP address: location, ISP, country, city, timezone, and network details.
+- [QR Code Shed](https://qrcodeshed.com/bulk-qr-code-generator/): Generate a ZIP of named QR images from a CSV processed locally in the browser.
 
 ## Text Tools
 
