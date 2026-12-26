@@ -4,11 +4,11 @@
 
 All tools are free and require no account. Built and maintained at **[privatool.com](https://privatool.com)**.
 
-There are currently **140 tools** across 9 categories.
+There are currently **141 tools** across 9 categories.
 
 ## Contents
 
-- [Image Tools](#image-tools) (31)
+- [Image Tools](#image-tools) (32)
 - [PDF Tools](#pdf-tools) (29)
 - [Developer Tools](#developer-tools) (36)
 - [Text Tools](#text-tools) (19)
@@ -53,6 +53,7 @@ There are currently **140 tools** across 9 categories.
 - [AVIF to PNG Converter](https://privatool.com/tools/avif-to-png): Convert AVIF to PNG online free. Get a lossless PNG image. No upload — files convert locally in your browser.
 - [HEIC to JPG Converter](https://privatool.com/tools/heic-to-jpg): Convert HEIC to JPG online free. Adjust quality to shrink file size. No upload — files convert locally in your browser.
 - [HEIC to PNG Converter](https://privatool.com/tools/heic-to-png): Convert HEIC to PNG online free. Get a lossless PNG image. No upload — files convert locally in your browser.
+- [Before and After Image Comparison](https://imgcombiner.com/before-after-image-comparison): Align two photos locally, drag a divider to compare them and save the split as a still image.
 
 ## PDF Tools
 
