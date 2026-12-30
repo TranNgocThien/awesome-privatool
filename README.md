@@ -53,6 +53,7 @@ There are currently **140 tools** across 9 categories.
 - [AVIF to PNG Converter](https://privatool.com/tools/avif-to-png): Convert AVIF to PNG online free. Get a lossless PNG image. No upload — files convert locally in your browser.
 - [HEIC to JPG Converter](https://privatool.com/tools/heic-to-jpg): Convert HEIC to JPG online free. Adjust quality to shrink file size. No upload — files convert locally in your browser.
 - [HEIC to PNG Converter](https://privatool.com/tools/heic-to-png): Convert HEIC to PNG online free. Get a lossless PNG image. No upload — files convert locally in your browser.
+- [LobbyClip photo layout](https://www.lobbyclip.com/#studio): Combine two photos into a branded PNG locally in your browser for free; separate AI video generation is cloud-based and paid.
 
 ## PDF Tools
 
